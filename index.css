@@ -1,0 +1,11 @@
+/* Global fallback styles for Vercel production builds */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
